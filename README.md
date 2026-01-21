@@ -75,6 +75,7 @@ UNESCO (2017). Education for Sustainable Development Goals: Learning Objectives.
 
 
 Λίστα προτεινόμενου εξοπλισμού *
+
 Tale-bot Pro & Activity Box Bundle - Eduk8 - LEGO® Education Academy Ελλάδα | Προιόντα ρομποτικής
 blue bot (θα αξιοποιηθεί ο εξοπλισμός του σχολείου)
 Blue-Bot Programming TacTile Reader 
